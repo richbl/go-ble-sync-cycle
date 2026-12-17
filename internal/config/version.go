@@ -3,7 +3,7 @@ package config
 // Application name and version information
 const (
 	appName    = "BLE Sync Cycle"
-	appVersion = "v0.65.0"
+	appVersion = "v0.65.1"
 )
 
 // GetVersion returns the current application version
